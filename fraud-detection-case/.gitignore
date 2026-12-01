@@ -1,0 +1,14 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore large data files
+data/*.zip
+data/*.tar.gz
+
+# Ignore macOS system files
+.DS_Store
+
