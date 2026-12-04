@@ -1,4 +1,4 @@
-# AIM Machine Learning Case Studies
+# AIM Data Science Case Studies
 
 Group case projects from machine learning and big data courses in the BS Data Science and Business Analytics program at the Asian Institute of Management (AIM), Manila.
 
